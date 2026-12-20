@@ -1,23 +1,24 @@
 # Same Magic = Same Geometry?
 
-**Bo-Xuan Ge** · [Verification guide](verification/README.md) · [Exact results](verification/report_exact.json) · [Full results](verification/report.json) · [Figures](verification/Figs/)
+**Bo-Xuan Ge** · [Numerical checks (PDF)](Supplement.pdf) · [Verification guide](verification/README.md) · [Exact results](verification/report_exact.json) · [Full results](verification/report.json) · [Figures](verification/Figs/)
 
 Two perturbations of a holographic code can agree in eight leading resource coefficients and still differ in whether one set of edge weights accounts for the regional entropy responses. This repository contains the inputs and calculations for the triangle bridge and the two squares sharing an edge.
 
 ![The two six-vertex networks, with the decoded region and cut bonds marked](verification/Figs/networks.png)
 
-The [verification directory](verification/) contains the calculations for this version of the paper. Use the [guide to the paper](#guide-to-the-paper) to find a proof and the corresponding check, or start with the [reproduction commands](#reproduce-the-results).
+The proofs are in the article and its appendices. The [verification report](Supplement.pdf) (sections S1–S16) describes the independent numerical checks. The [guide to the paper](#guide-to-the-paper) links each result to the relevant code and data in [verification/](verification/). You can copy the [reproduction commands](#reproduce-the-results) below.
 
 ## Check the files first
 
-Download the repository or clone it and open a terminal at its root. A standard Python installation suffices to check the files.
+Download the repository or clone it and open a terminal at its root. A standard Python installation suffices. The first command checks the PDF, this README and the earlier calculations. The second check covers the files in [verification/](verification/).
 
 ```sh
+python -B check_integrity.py
 cd verification
 python -B check_files.py
 ```
 
-The check covers the source files, two frozen inputs in [inputs.zip](verification/charts/dense/inputs.zip), certificates, numerical results, documentation and six figures. The SHA-256 digest of [manifest.sha256](verification/manifest.sha256), with LF line endings, is
+The files in this directory include the source files, two frozen inputs in [inputs.zip](verification/charts/dense/inputs.zip), certificates, numerical results, documentation and six figures. The SHA-256 digest of [manifest.sha256](verification/manifest.sha256), with LF line endings, is
 
 ```text
 3181f541d167d483521bb81a69af8e0e2023ed5f260e719694624ca3ca5f8814
@@ -53,9 +54,9 @@ These two commands run separately from the 48 stages. The first reads the [finit
 
 ## Guide to the paper
 
-The main text and Appendices A–E give the proofs. The table uses B1 for the first subsection of Appendix B, and S1–S16 for the sections of the supplement. For the excluded regions, Table IX in Appendix C3 gives the witnesses and S3 explains how to check them against [the reference data](verification/reference/design.json).
+In the table, B1 denotes the first subsection of Appendix B. S1–S16 refer to the [verification report](Supplement.pdf). For the excluded regions, Table IX in Appendix C3 gives the witnesses and S3 explains how to check them against [the reference data](verification/reference/design.json).
 
-| Calculation | Article | Supplement | Code and data |
+| Calculation | Article | Verification report | Code and data |
 | --- | --- | --- | --- |
 | Physical inputs, normalisation and the eight resource coefficients | Section II, Appendix A | S1, S6 | [Generators](verification/charts/dense/inputs.zip), [exact forms](verification/charts/dense/exact_resources.py), [dense reconstruction](verification/charts/dense/resources.py) |
 | Equal-resource families, matched controls and continuation | Sections III B and VIII, Appendix B, subsections 1, 5 and 6 | S6–S7 | [Chart bounds](verification/charts/theorem.py), [certificates](verification/charts/certificate.json), [continuation](verification/charts/numerical/trace_paths.py) |
@@ -75,7 +76,7 @@ The exact bounds in the paper apply on the stated domains. Numerical minima are 
 
 ## Earlier calculations
 
-The directories S39, S50, S56 and S59 refer to earlier calculations. Their names are independent of the supplement's section numbers. Their [original instructions](https://github.com/boxuange/same-magic-different-geometry/blob/51e7d46d0d075655c17a25001534b8413523d93c/README.md) describe the archived Gram bounds and the scope of those checks. The root-level `requirements.txt`, `check_integrity.py`, `SHA256_MANIFEST.json` and `verify_all.py` belong to that workflow. Run `python -B check_integrity.py` at the repository root to check the older files. The current calculations use the same two generator arrays as S50 and S56.
+The directories S39, S50, S56 and S59 refer to earlier calculations. Their numbers are unrelated to the sections of the verification report. Their [original instructions](https://github.com/boxuange/same-magic-different-geometry/blob/51e7d46d0d075655c17a25001534b8413523d93c/README.md) describe the archived Gram bounds and the scope of those checks. The root-level `requirements.txt` and `verify_all.py` belong to that workflow. The current calculations use the same two generator arrays as S50 and S56.
 
 ## Citation and reuse
 

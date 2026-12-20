@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "d12a0b4baef021a7d57bea55d2709c5d2c0e7c466e87657e3e701844a2c78fab",
-      "size_bytes": 8307
+      "sha256": "7fa942aee581b128574836aa53d16acc4a6c51cf02447057ba53ea126507b7c1",
+      "size_bytes": 8468
     },
     {
       "path": "S39/certified_five_ci_frozen_physical_s39_results.json",
@@ -165,6 +165,11 @@
       "path": "S59/s59_sharpened_bound.py",
       "sha256": "41ecdc4eb892d8150be5318341dad30f315b54adfb029fabdcded8e0f5792e6e",
       "size_bytes": 2110
+    },
+    {
+      "path": "Supplement.pdf",
+      "sha256": "f6a240807ff3451ed23428008b52cf53d90079db53118035196ac378067be256",
+      "size_bytes": 352487
     },
     {
       "path": "check_integrity.py",
