@@ -1,0 +1,258 @@
+{
+  "domain": "0 <= h ||x||^2 <= 1/8, h >= 0, ||n|| = 1",
+  "d": "ln(2)/8",
+  "terminal_weight": "ln(2)",
+  "bound_chart_norm": "1023/1000",
+  "certified_chart_h": "1/10",
+  "bridge": {
+    "rows": {
+      "0": {
+        "bonds": 2,
+        "negative_response_rank": 0,
+        "assignments": 64,
+        "cut_leaf_cases": 60,
+        "tied_at_zero": 1,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "1": {
+        "bonds": 2,
+        "negative_response_rank": 0,
+        "assignments": 64,
+        "cut_leaf_cases": 60,
+        "tied_at_zero": 1,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "35": {
+        "bonds": 3,
+        "negative_response_rank": 15,
+        "assignments": 64,
+        "cut_leaf_cases": 60,
+        "tied_at_zero": 1,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "035": {
+        "bonds": 5,
+        "negative_response_rank": 27,
+        "assignments": 64,
+        "cut_leaf_cases": 60,
+        "tied_at_zero": 2,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "135": {
+        "bonds": 5,
+        "negative_response_rank": 27,
+        "assignments": 64,
+        "cut_leaf_cases": 60,
+        "tied_at_zero": 2,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      }
+    },
+    "atoms": {
+      "0": 2,
+      "1": 2,
+      "35": 3
+    },
+    "centres": [
+      "s035",
+      "s135"
+    ],
+    "direct_bounds": {
+      "0": "0",
+      "1": "0",
+      "35": "7085723772392837395786839413503033940706623/2787593149816327892691964784081045188247552"
+    },
+    "centre_bounds": {
+      "035": "1227686515197732430924259415541687608047869/5575186299632655785383929568162090376495104",
+      "135": "1227686515197732430924259415541687608047869/5575186299632655785383929568162090376495104"
+    },
+    "defect_ranks": {
+      "035": 12,
+      "135": 12
+    },
+    "leaf_to_atom": {
+      "00": "0",
+      "01": "0",
+      "02": "0",
+      "10": "1",
+      "11": "1",
+      "12": "1",
+      "20": "sink",
+      "21": "sink",
+      "30": "35",
+      "31": "35",
+      "40": "sink",
+      "41": "sink",
+      "42": "sink",
+      "50": "35",
+      "51": "35",
+      "52": "35"
+    },
+    "single_qubit_bits": {
+      "00": 1,
+      "01": 1,
+      "02": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "20": 1,
+      "21": 1,
+      "30": 1,
+      "31": 1,
+      "40": 1,
+      "41": 1,
+      "42": 1,
+      "50": 1,
+      "51": 1,
+      "52": 1
+    },
+    "verified_assignments": 320
+  },
+  "square": {
+    "rows": {
+      "0": {
+        "bonds": 2,
+        "negative_response_rank": 0,
+        "assignments": 512,
+        "cut_leaf_cases": 504,
+        "tied_at_zero": 1,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "1": {
+        "bonds": 2,
+        "negative_response_rank": 0,
+        "assignments": 512,
+        "cut_leaf_cases": 504,
+        "tied_at_zero": 1,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "5": {
+        "bonds": 2,
+        "negative_response_rank": 3,
+        "assignments": 512,
+        "cut_leaf_cases": 504,
+        "tied_at_zero": 1,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "05": {
+        "bonds": 4,
+        "negative_response_rank": 7,
+        "assignments": 512,
+        "cut_leaf_cases": 504,
+        "tied_at_zero": 2,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "15": {
+        "bonds": 4,
+        "negative_response_rank": 7,
+        "assignments": 512,
+        "cut_leaf_cases": 504,
+        "tied_at_zero": 2,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "25": {
+        "bonds": 3,
+        "negative_response_rank": 7,
+        "assignments": 512,
+        "cut_leaf_cases": 504,
+        "tied_at_zero": 1,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      },
+      "a": {
+        "bonds": 1,
+        "negative_response_rank": 0,
+        "assignments": 512,
+        "cut_leaf_cases": 504,
+        "tied_at_zero": 2,
+        "matrix_identities": 2,
+        "min_positive_background_gap_in_d": 2
+      },
+      "25a": {
+        "bonds": 4,
+        "negative_response_rank": 15,
+        "assignments": 512,
+        "cut_leaf_cases": 504,
+        "tied_at_zero": 3,
+        "matrix_identities": 1,
+        "min_positive_background_gap_in_d": 2
+      }
+    },
+    "atoms": {
+      "0": 2,
+      "1": 2,
+      "5": 2,
+      "2": 1,
+      "a": 1
+    },
+    "centres": [
+      "s05",
+      "s15",
+      "s2a"
+    ],
+    "direct_bounds": {
+      "0": "0",
+      "1": "0",
+      "5": "16479331893474879557275017186437596194413/10889035741470030830827987437816582766592",
+      "2": "5484379478510578855662397787704095115805/87112285931760246646623899502532662132736",
+      "a": "0"
+    },
+    "centre_bounds": {
+      "05": "5484379478510578855662397787704095115805/87112285931760246646623899502532662132736",
+      "15": "5484379478510578855662397787704095115805/87112285931760246646623899502532662132736",
+      "2a": "1337219854658410804195102573213000884419/2722258935367507707706996859454145691648"
+    },
+    "defect_ranks": {
+      "05": 4,
+      "15": 4,
+      "2a": 8
+    },
+    "leaf_to_atom": {
+      "00": "0",
+      "01": "0",
+      "02": "0",
+      "10": "1",
+      "11": "1",
+      "12": "1",
+      "20": "2",
+      "21": "2",
+      "30": "a",
+      "31": "sink",
+      "40": "sink",
+      "41": "sink",
+      "42": "sink",
+      "50": "5",
+      "51": "5",
+      "52": "5"
+    },
+    "single_qubit_bits": {
+      "00": 1,
+      "01": 1,
+      "02": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "20": 1,
+      "21": 1,
+      "30": 1,
+      "31": 1,
+      "40": 1,
+      "41": 1,
+      "42": 1,
+      "50": 1,
+      "51": 1,
+      "52": 1
+    },
+    "verified_assignments": 4096
+  },
+  "status": "PASS"
+}

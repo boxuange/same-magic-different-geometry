@@ -1,0 +1,90 @@
+{
+  "seed": 87341,
+  "changing_dimension": [
+    {
+      "e": 0.1,
+      "unoptimised_trace": 0.05554607526889201,
+      "identity_mq": 0.019736104671974508,
+      "larger_output_scaled": 1.9736104671974504
+    },
+    {
+      "e": 0.03,
+      "unoptimised_trace": 0.007205723942182874,
+      "identity_mq": 0.0017978420393024441,
+      "larger_output_scaled": 1.9976022658916046
+    },
+    {
+      "e": 0.01,
+      "unoptimised_trace": 0.0010209369433368796,
+      "identity_mq": 0.0001999733361331968,
+      "larger_output_scaled": 1.9997333613319679
+    },
+    {
+      "e": 0.003,
+      "unoptimised_trace": 0.00011356359225385301,
+      "identity_mq": 1.799978400229829e-05,
+      "larger_output_scaled": 1.9999760002553657
+    },
+    {
+      "e": 0.001,
+      "unoptimised_trace": 1.4815496243294025e-05,
+      "identity_mq": 1.9999973338569177e-06,
+      "larger_output_scaled": 1.9999973338569177
+    }
+  ],
+  "fixed_output": [
+    {
+      "m": 2,
+      "q": 1,
+      "unitary_coefficient_rank": [
+        0.3471676696998655,
+        0
+      ],
+      "stinespring_coefficient_rank": [
+        0.3471676696998654,
+        18
+      ],
+      "absolute_difference": 1.1102230246251565e-16
+    },
+    {
+      "m": 2,
+      "q": 2,
+      "unitary_coefficient_rank": [
+        0.3951018783744691,
+        9
+      ],
+      "stinespring_coefficient_rank": [
+        0.3951018783744691,
+        81
+      ],
+      "absolute_difference": 0.0
+    },
+    {
+      "m": 2,
+      "q": 3,
+      "unitary_coefficient_rank": [
+        0.47722578403859434,
+        24
+      ],
+      "stinespring_coefficient_rank": [
+        0.47722578403859434,
+        186
+      ],
+      "absolute_difference": 0.0
+    },
+    {
+      "m": 3,
+      "q": 2,
+      "unitary_coefficient_rank": [
+        0.540531982136102,
+        24
+      ],
+      "stinespring_coefficient_rank": [
+        0.540531982136102,
+        536
+      ],
+      "absolute_difference": 0.0
+    }
+  ],
+  "status": "PASS"
+}

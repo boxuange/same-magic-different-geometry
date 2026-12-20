@@ -1,0 +1,1088 @@
+{
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "method": "SLSQP",
+  "relative_radius_interval": [
+    0.0001,
+    1.0
+  ],
+  "ftol": 2e-12,
+  "maxiter": 240,
+  "bridge_sum": {
+    "strict_bound_in_article": 0.0126,
+    "starts": 32,
+    "converged": 32,
+    "accepted": 32,
+    "seed": 20261219,
+    "best_start": 5,
+    "smallest_observed": 0.030455226605925548,
+    "reference_leakage": 8.743006318923108e-16,
+    "ratios": [
+      0.030455226605925548
+    ],
+    "y": [
+      -0.0010483376711810527,
+      0.0004650475693184651,
+      -0.0024535847962361902,
+      0.0012902094919555846
+    ],
+    "x": [
+      1.0001992500790535,
+      -6.364047042696743e-05,
+      -0.0010483376711810527,
+      0.0005638108773396161,
+      5.23882387127968e-05,
+      0.0004650475693184651,
+      -0.0024535847962361902,
+      0.0013606087711026675,
+      -0.0009913198845442487,
+      -0.0004596032111614737,
+      0.0011360133506652084,
+      -5.084234459794731e-05,
+      0.0012902094919555846
+    ],
+    "n": [
+      0.17101361016751296,
+      -0.9810575097856821,
+      -0.09099729463335829
+    ],
+    "relative_radius": 1.0,
+    "transverse_ratio": 0.0519042740119142,
+    "transverse_limit": 0.21,
+    "maximum_resource_error": 1.7763568394002505e-15,
+    "maximum_scaled_error": 8.070539338236923e-16,
+    "trials": [
+      {
+        "index": 0,
+        "status": 0,
+        "iterations": 28,
+        "accepted": true,
+        "observed": 0.030455226605946656
+      },
+      {
+        "index": 1,
+        "status": 0,
+        "iterations": 30,
+        "accepted": true,
+        "observed": 0.0371889431117077
+      },
+      {
+        "index": 2,
+        "status": 0,
+        "iterations": 24,
+        "accepted": true,
+        "observed": 0.030455226605926488
+      },
+      {
+        "index": 3,
+        "status": 0,
+        "iterations": 29,
+        "accepted": true,
+        "observed": 0.03070939816871679
+      },
+      {
+        "index": 4,
+        "status": 0,
+        "iterations": 29,
+        "accepted": true,
+        "observed": 0.03070939816871125
+      },
+      {
+        "index": 5,
+        "status": 0,
+        "iterations": 31,
+        "accepted": true,
+        "observed": 0.030455226605925548
+      },
+      {
+        "index": 6,
+        "status": 0,
+        "iterations": 21,
+        "accepted": true,
+        "observed": 0.03761497691978572
+      },
+      {
+        "index": 7,
+        "status": 0,
+        "iterations": 33,
+        "accepted": true,
+        "observed": 0.0371889431117015
+      },
+      {
+        "index": 8,
+        "status": 0,
+        "iterations": 31,
+        "accepted": true,
+        "observed": 0.037188943111724486
+      },
+      {
+        "index": 9,
+        "status": 0,
+        "iterations": 38,
+        "accepted": true,
+        "observed": 0.030709398168711273
+      },
+      {
+        "index": 10,
+        "status": 0,
+        "iterations": 23,
+        "accepted": true,
+        "observed": 0.03718894311170179
+      },
+      {
+        "index": 11,
+        "status": 0,
+        "iterations": 23,
+        "accepted": true,
+        "observed": 0.030709398168711873
+      },
+      {
+        "index": 12,
+        "status": 0,
+        "iterations": 30,
+        "accepted": true,
+        "observed": 0.03718894311169958
+      },
+      {
+        "index": 13,
+        "status": 0,
+        "iterations": 37,
+        "accepted": true,
+        "observed": 0.030455226605928462
+      },
+      {
+        "index": 14,
+        "status": 0,
+        "iterations": 30,
+        "accepted": true,
+        "observed": 0.03718894311169867
+      },
+      {
+        "index": 15,
+        "status": 0,
+        "iterations": 26,
+        "accepted": true,
+        "observed": 0.030709398168713924
+      },
+      {
+        "index": 16,
+        "status": 0,
+        "iterations": 44,
+        "accepted": true,
+        "observed": 0.030455226605936237
+      },
+      {
+        "index": 17,
+        "status": 0,
+        "iterations": 28,
+        "accepted": true,
+        "observed": 0.03718894311169794
+      },
+      {
+        "index": 18,
+        "status": 0,
+        "iterations": 34,
+        "accepted": true,
+        "observed": 0.030455226605925905
+      },
+      {
+        "index": 19,
+        "status": 0,
+        "iterations": 40,
+        "accepted": true,
+        "observed": 0.030709398168727295
+      },
+      {
+        "index": 20,
+        "status": 0,
+        "iterations": 30,
+        "accepted": true,
+        "observed": 0.03718894311170716
+      },
+      {
+        "index": 21,
+        "status": 0,
+        "iterations": 21,
+        "accepted": true,
+        "observed": 0.030709398168713046
+      },
+      {
+        "index": 22,
+        "status": 0,
+        "iterations": 30,
+        "accepted": true,
+        "observed": 0.03718894311171224
+      },
+      {
+        "index": 23,
+        "status": 0,
+        "iterations": 30,
+        "accepted": true,
+        "observed": 0.03718894311170708
+      },
+      {
+        "index": 24,
+        "status": 0,
+        "iterations": 34,
+        "accepted": true,
+        "observed": 0.03761497691977748
+      },
+      {
+        "index": 25,
+        "status": 0,
+        "iterations": 21,
+        "accepted": true,
+        "observed": 0.030709398168715003
+      },
+      {
+        "index": 26,
+        "status": 0,
+        "iterations": 36,
+        "accepted": true,
+        "observed": 0.03761497691978316
+      },
+      {
+        "index": 27,
+        "status": 0,
+        "iterations": 44,
+        "accepted": true,
+        "observed": 0.03045522660592593
+      },
+      {
+        "index": 28,
+        "status": 0,
+        "iterations": 24,
+        "accepted": true,
+        "observed": 0.030455226605926207
+      },
+      {
+        "index": 29,
+        "status": 0,
+        "iterations": 51,
+        "accepted": true,
+        "observed": 0.030455226605931106
+      },
+      {
+        "index": 30,
+        "status": 0,
+        "iterations": 40,
+        "accepted": true,
+        "observed": 0.030455226605931557
+      },
+      {
+        "index": 31,
+        "status": 0,
+        "iterations": 40,
+        "accepted": true,
+        "observed": 0.037614976919786956
+      }
+    ]
+  },
+  "square_triple": {
+    "strict_bound_in_article": 0.00049,
+    "starts": 32,
+    "converged": 32,
+    "accepted": 30,
+    "seed": 20261219,
+    "best_start": 20,
+    "smallest_observed": 0.001160779251597673,
+    "reference_leakage": 8.326672684688674e-17,
+    "ratios": [
+      0.001160779251597673
+    ],
+    "y": [
+      -0.0007535089171274674,
+      0.00038938018690851323,
+      0.0003004690076582869,
+      1.8048747583338364e-05
+    ],
+    "x": [
+      1.0000522618628223,
+      -0.0007535089171274674,
+      0.00038938018690851323,
+      -6.325745140100172e-05,
+      -2.3182709424852972e-05,
+      -0.00030962704157387405,
+      -3.126952462280335e-05,
+      -0.00048513986259532876,
+      -0.00010647903599538652,
+      -8.632000761147971e-05,
+      0.001098624745379699,
+      0.0003004690076582869,
+      1.8048747583338364e-05
+    ],
+    "n": [
+      -0.2547377460845356,
+      0.4908388912208112,
+      -0.8331781703722771
+    ],
+    "relative_radius": 1.0,
+    "transverse_ratio": 0.038686452971537166,
+    "transverse_limit": 1.6,
+    "maximum_resource_error": 1.7763568394002505e-15,
+    "maximum_scaled_error": 6.63682246482484e-15,
+    "trials": [
+      {
+        "index": 0,
+        "status": 0,
+        "iterations": 38,
+        "accepted": true,
+        "observed": 0.001160779251597684
+      },
+      {
+        "index": 1,
+        "status": 0,
+        "iterations": 67,
+        "accepted": true,
+        "observed": 0.0012057029364400764
+      },
+      {
+        "index": 2,
+        "status": 0,
+        "iterations": 56,
+        "accepted": true,
+        "observed": 0.0011607792515977264
+      },
+      {
+        "index": 3,
+        "status": 0,
+        "iterations": 57,
+        "accepted": true,
+        "observed": 0.0012057029364400775
+      },
+      {
+        "index": 4,
+        "status": 0,
+        "iterations": 59,
+        "accepted": false,
+        "reason": "outside the certified transverse ball"
+      },
+      {
+        "index": 5,
+        "status": 0,
+        "iterations": 57,
+        "accepted": true,
+        "observed": 0.001205702936440085
+      },
+      {
+        "index": 6,
+        "status": 0,
+        "iterations": 72,
+        "accepted": true,
+        "observed": 0.0012057029364400788
+      },
+      {
+        "index": 7,
+        "status": 0,
+        "iterations": 58,
+        "accepted": true,
+        "observed": 0.0012057029364400758
+      },
+      {
+        "index": 8,
+        "status": 0,
+        "iterations": 45,
+        "accepted": true,
+        "observed": 0.0011607792515976791
+      },
+      {
+        "index": 9,
+        "status": 0,
+        "iterations": 190,
+        "accepted": true,
+        "observed": 0.001160779251597715
+      },
+      {
+        "index": 10,
+        "status": 0,
+        "iterations": 48,
+        "accepted": true,
+        "observed": 0.0011607792515977021
+      },
+      {
+        "index": 11,
+        "status": 0,
+        "iterations": 63,
+        "accepted": true,
+        "observed": 0.0011607792515977054
+      },
+      {
+        "index": 12,
+        "status": 0,
+        "iterations": 49,
+        "accepted": true,
+        "observed": 0.001160779251597697
+      },
+      {
+        "index": 13,
+        "status": 0,
+        "iterations": 44,
+        "accepted": true,
+        "observed": 0.0011607792515976737
+      },
+      {
+        "index": 14,
+        "status": 0,
+        "iterations": 40,
+        "accepted": true,
+        "observed": 0.0012057029364401024
+      },
+      {
+        "index": 15,
+        "status": 0,
+        "iterations": 32,
+        "accepted": true,
+        "observed": 0.001160779251597688
+      },
+      {
+        "index": 16,
+        "status": 0,
+        "iterations": 42,
+        "accepted": true,
+        "observed": 0.0011607792515976778
+      },
+      {
+        "index": 17,
+        "status": 0,
+        "iterations": 82,
+        "accepted": false,
+        "reason": "outside the certified transverse ball"
+      },
+      {
+        "index": 18,
+        "status": 0,
+        "iterations": 58,
+        "accepted": true,
+        "observed": 0.0012057029364400805
+      },
+      {
+        "index": 19,
+        "status": 0,
+        "iterations": 41,
+        "accepted": true,
+        "observed": 0.0012057029364400769
+      },
+      {
+        "index": 20,
+        "status": 0,
+        "iterations": 49,
+        "accepted": true,
+        "observed": 0.001160779251597673
+      },
+      {
+        "index": 21,
+        "status": 0,
+        "iterations": 67,
+        "accepted": true,
+        "observed": 0.0011607792515976854
+      },
+      {
+        "index": 22,
+        "status": 0,
+        "iterations": 37,
+        "accepted": true,
+        "observed": 0.0011607792515976845
+      },
+      {
+        "index": 23,
+        "status": 0,
+        "iterations": 87,
+        "accepted": true,
+        "observed": 0.0012057029364400792
+      },
+      {
+        "index": 24,
+        "status": 0,
+        "iterations": 34,
+        "accepted": true,
+        "observed": 0.0011607792515976783
+      },
+      {
+        "index": 25,
+        "status": 0,
+        "iterations": 45,
+        "accepted": true,
+        "observed": 0.001160779251597678
+      },
+      {
+        "index": 26,
+        "status": 0,
+        "iterations": 90,
+        "accepted": true,
+        "observed": 0.0012057029364400797
+      },
+      {
+        "index": 27,
+        "status": 0,
+        "iterations": 32,
+        "accepted": true,
+        "observed": 0.0012057029364400788
+      },
+      {
+        "index": 28,
+        "status": 0,
+        "iterations": 58,
+        "accepted": true,
+        "observed": 0.0011607792515976765
+      },
+      {
+        "index": 29,
+        "status": 0,
+        "iterations": 60,
+        "accepted": true,
+        "observed": 0.0012057029364401365
+      },
+      {
+        "index": 30,
+        "status": 0,
+        "iterations": 72,
+        "accepted": true,
+        "observed": 0.0012057029364400899
+      },
+      {
+        "index": 31,
+        "status": 0,
+        "iterations": 59,
+        "accepted": true,
+        "observed": 0.0011607792515976832
+      }
+    ]
+  },
+  "square_pair": {
+    "strict_bound_in_article": 9.7e-06,
+    "starts": 32,
+    "converged": 26,
+    "accepted": 25,
+    "seed": 20261219,
+    "best_start": 5,
+    "smallest_observed": 7.460132967615104e-05,
+    "reference_leakage": 5.551115123125783e-17,
+    "ratios": [
+      7.460132967615104e-05
+    ],
+    "y": [
+      0.0007285382343720709,
+      -0.0004819991297821889,
+      -0.00021658273945010975,
+      8.927034779785415e-07
+    ],
+    "x": [
+      0.9999457612687483,
+      0.0007285382343720709,
+      -0.0004819991297821889,
+      6.762615711811572e-05,
+      5.906121393377939e-05,
+      0.00021367072946925551,
+      -4.491564649242482e-06,
+      0.0004407015135621648,
+      0.0002046740878228967,
+      6.616681004819365e-05,
+      -0.0010240192846712602,
+      -0.00021658273945010975,
+      8.927034779785415e-07
+    ],
+    "n": [
+      0.2901181979380005,
+      -0.4978549570125666,
+      0.8172954624878488
+    ],
+    "relative_radius": 0.9999999999999847,
+    "transverse_ratio": 0.03261063269783576,
+    "transverse_limit": 1.6,
+    "maximum_resource_error": 8.881784197001252e-16,
+    "maximum_scaled_error": 4.003705491444702e-15,
+    "trials": [
+      {
+        "index": 0,
+        "status": 0,
+        "iterations": 40,
+        "accepted": true,
+        "observed": 0.00013958977515165315
+      },
+      {
+        "index": 1,
+        "status": 0,
+        "iterations": 54,
+        "accepted": true,
+        "observed": 0.00013958977515166223
+      },
+      {
+        "index": 2,
+        "status": 9,
+        "iterations": 240,
+        "accepted": false
+      },
+      {
+        "index": 3,
+        "status": 0,
+        "iterations": 68,
+        "accepted": false,
+        "reason": "outside the certified transverse ball"
+      },
+      {
+        "index": 4,
+        "status": 0,
+        "iterations": 84,
+        "accepted": true,
+        "observed": 0.00013958977515167543
+      },
+      {
+        "index": 5,
+        "status": 0,
+        "iterations": 23,
+        "accepted": true,
+        "observed": 7.460132967615104e-05
+      },
+      {
+        "index": 6,
+        "status": 0,
+        "iterations": 73,
+        "accepted": true,
+        "observed": 0.00012704217519548104
+      },
+      {
+        "index": 7,
+        "status": 0,
+        "iterations": 54,
+        "accepted": true,
+        "observed": 0.0001395897751517061
+      },
+      {
+        "index": 8,
+        "status": 0,
+        "iterations": 36,
+        "accepted": true,
+        "observed": 0.00012704217519547906
+      },
+      {
+        "index": 9,
+        "status": 8,
+        "iterations": 240,
+        "accepted": false
+      },
+      {
+        "index": 10,
+        "status": 0,
+        "iterations": 55,
+        "accepted": true,
+        "observed": 7.46013296761552e-05
+      },
+      {
+        "index": 11,
+        "status": 0,
+        "iterations": 150,
+        "accepted": true,
+        "observed": 8.469827214659032e-05
+      },
+      {
+        "index": 12,
+        "status": 0,
+        "iterations": 52,
+        "accepted": true,
+        "observed": 0.00013958977515164976
+      },
+      {
+        "index": 13,
+        "status": 0,
+        "iterations": 65,
+        "accepted": true,
+        "observed": 0.0001270421751954762
+      },
+      {
+        "index": 14,
+        "status": 0,
+        "iterations": 33,
+        "accepted": true,
+        "observed": 0.00012704217519547622
+      },
+      {
+        "index": 15,
+        "status": 0,
+        "iterations": 37,
+        "accepted": true,
+        "observed": 8.469827214659325e-05
+      },
+      {
+        "index": 16,
+        "status": 0,
+        "iterations": 39,
+        "accepted": true,
+        "observed": 0.00013958977515221067
+      },
+      {
+        "index": 17,
+        "status": 0,
+        "iterations": 122,
+        "accepted": true,
+        "observed": 0.0001270421751954693
+      },
+      {
+        "index": 18,
+        "status": 4,
+        "iterations": 87,
+        "accepted": false
+      },
+      {
+        "index": 19,
+        "status": 0,
+        "iterations": 63,
+        "accepted": true,
+        "observed": 0.0001270421751954764
+      },
+      {
+        "index": 20,
+        "status": 0,
+        "iterations": 47,
+        "accepted": true,
+        "observed": 0.00013958977515166285
+      },
+      {
+        "index": 21,
+        "status": 0,
+        "iterations": 174,
+        "accepted": true,
+        "observed": 0.00012704217519568232
+      },
+      {
+        "index": 22,
+        "status": 0,
+        "iterations": 49,
+        "accepted": true,
+        "observed": 0.00013958977515188563
+      },
+      {
+        "index": 23,
+        "status": 9,
+        "iterations": 240,
+        "accepted": false
+      },
+      {
+        "index": 24,
+        "status": 0,
+        "iterations": 29,
+        "accepted": true,
+        "observed": 0.0001395897751516427
+      },
+      {
+        "index": 25,
+        "status": 0,
+        "iterations": 52,
+        "accepted": true,
+        "observed": 0.0001395897751516379
+      },
+      {
+        "index": 26,
+        "status": 0,
+        "iterations": 165,
+        "accepted": true,
+        "observed": 0.0001270421751954842
+      },
+      {
+        "index": 27,
+        "status": 0,
+        "iterations": 42,
+        "accepted": true,
+        "observed": 0.00012704217519547532
+      },
+      {
+        "index": 28,
+        "status": 8,
+        "iterations": 112,
+        "accepted": false
+      },
+      {
+        "index": 29,
+        "status": 0,
+        "iterations": 55,
+        "accepted": true,
+        "observed": 0.0001395897751516379
+      },
+      {
+        "index": 30,
+        "status": 9,
+        "iterations": 240,
+        "accepted": false
+      },
+      {
+        "index": 31,
+        "status": 0,
+        "iterations": 35,
+        "accepted": true,
+        "observed": 0.00012704217519547708
+      }
+    ]
+  },
+  "square_six": {
+    "strict_bound_in_article": 1e-07,
+    "starts": 32,
+    "converged": 32,
+    "accepted": 32,
+    "seed": 20261219,
+    "best_start": 19,
+    "smallest_observed": 5.4733450171239315e-05,
+    "reference_leakage": 1.5265566588595902e-16,
+    "ratios": [
+      5.4733450171239315e-05,
+      5.473345017120498e-05,
+      5.4733450171200426e-05
+    ],
+    "y": [
+      -0.0005225114569562062,
+      2.367335519411947e-05,
+      0.0007322239156541452,
+      -1.6416057610376637e-05
+    ],
+    "x": [
+      1.0000598408463721,
+      -0.0005225114569562062,
+      2.367335519411947e-05,
+      -3.0162984193277735e-05,
+      -1.4573991919611267e-05,
+      -0.00031127304443660683,
+      -0.00024397175201777813,
+      -0.00012448483428914255,
+      4.450090461836053e-05,
+      4.065422140061484e-05,
+      0.00036250087818353894,
+      0.0007322239156541452,
+      -1.6416057610376637e-05
+    ],
+    "n": [
+      -0.28243719826511693,
+      0.5462749755539236,
+      -0.7885511271437716
+    ],
+    "relative_radius": 0.9999999999999998,
+    "transverse_ratio": 0.04625909710073153,
+    "transverse_limit": 1.6,
+    "maximum_resource_error": 1.7763568394002505e-15,
+    "maximum_scaled_error": 3.335529032499652e-15,
+    "trials": [
+      {
+        "index": 0,
+        "status": 0,
+        "iterations": 44,
+        "accepted": true,
+        "observed": 0.0004304858646928939
+      },
+      {
+        "index": 1,
+        "status": 0,
+        "iterations": 58,
+        "accepted": true,
+        "observed": 0.0006762429086893962
+      },
+      {
+        "index": 2,
+        "status": 0,
+        "iterations": 53,
+        "accepted": true,
+        "observed": 7.459186691194593e-05
+      },
+      {
+        "index": 3,
+        "status": 0,
+        "iterations": 46,
+        "accepted": true,
+        "observed": 5.4838603796614804e-05
+      },
+      {
+        "index": 4,
+        "status": 0,
+        "iterations": 158,
+        "accepted": true,
+        "observed": 0.0006704288003894564
+      },
+      {
+        "index": 5,
+        "status": 0,
+        "iterations": 44,
+        "accepted": true,
+        "observed": 5.483860379593964e-05
+      },
+      {
+        "index": 6,
+        "status": 0,
+        "iterations": 52,
+        "accepted": true,
+        "observed": 7.458436120870977e-05
+      },
+      {
+        "index": 7,
+        "status": 0,
+        "iterations": 64,
+        "accepted": true,
+        "observed": 5.483860379646483e-05
+      },
+      {
+        "index": 8,
+        "status": 0,
+        "iterations": 45,
+        "accepted": true,
+        "observed": 0.00043807132212642954
+      },
+      {
+        "index": 9,
+        "status": 0,
+        "iterations": 58,
+        "accepted": true,
+        "observed": 0.0004304858646929537
+      },
+      {
+        "index": 10,
+        "status": 0,
+        "iterations": 45,
+        "accepted": true,
+        "observed": 5.483860379592584e-05
+      },
+      {
+        "index": 11,
+        "status": 0,
+        "iterations": 52,
+        "accepted": true,
+        "observed": 7.458436120877437e-05
+      },
+      {
+        "index": 12,
+        "status": 0,
+        "iterations": 54,
+        "accepted": true,
+        "observed": 7.459186691186222e-05
+      },
+      {
+        "index": 13,
+        "status": 0,
+        "iterations": 107,
+        "accepted": true,
+        "observed": 7.459186691211497e-05
+      },
+      {
+        "index": 14,
+        "status": 0,
+        "iterations": 53,
+        "accepted": true,
+        "observed": 7.458436130291067e-05
+      },
+      {
+        "index": 15,
+        "status": 0,
+        "iterations": 69,
+        "accepted": true,
+        "observed": 7.459186691216618e-05
+      },
+      {
+        "index": 16,
+        "status": 0,
+        "iterations": 32,
+        "accepted": true,
+        "observed": 0.00043807132212644076
+      },
+      {
+        "index": 17,
+        "status": 0,
+        "iterations": 44,
+        "accepted": true,
+        "observed": 0.0006762429086893824
+      },
+      {
+        "index": 18,
+        "status": 0,
+        "iterations": 68,
+        "accepted": true,
+        "observed": 5.4733450171315636e-05
+      },
+      {
+        "index": 19,
+        "status": 0,
+        "iterations": 41,
+        "accepted": true,
+        "observed": 5.4733450171239315e-05
+      },
+      {
+        "index": 20,
+        "status": 0,
+        "iterations": 51,
+        "accepted": true,
+        "observed": 5.473345017141073e-05
+      },
+      {
+        "index": 21,
+        "status": 0,
+        "iterations": 55,
+        "accepted": true,
+        "observed": 7.458436120871111e-05
+      },
+      {
+        "index": 22,
+        "status": 0,
+        "iterations": 36,
+        "accepted": true,
+        "observed": 0.0006762429086894428
+      },
+      {
+        "index": 23,
+        "status": 0,
+        "iterations": 54,
+        "accepted": true,
+        "observed": 0.0004380713221264378
+      },
+      {
+        "index": 24,
+        "status": 0,
+        "iterations": 43,
+        "accepted": true,
+        "observed": 5.4733450172228887e-05
+      },
+      {
+        "index": 25,
+        "status": 0,
+        "iterations": 62,
+        "accepted": true,
+        "observed": 7.458436120867845e-05
+      },
+      {
+        "index": 26,
+        "status": 0,
+        "iterations": 23,
+        "accepted": true,
+        "observed": 0.0006704288003894433
+      },
+      {
+        "index": 27,
+        "status": 0,
+        "iterations": 67,
+        "accepted": true,
+        "observed": 7.458436120867822e-05
+      },
+      {
+        "index": 28,
+        "status": 0,
+        "iterations": 39,
+        "accepted": true,
+        "observed": 0.0004304858646928878
+      },
+      {
+        "index": 29,
+        "status": 0,
+        "iterations": 45,
+        "accepted": true,
+        "observed": 7.458436120867989e-05
+      },
+      {
+        "index": 30,
+        "status": 0,
+        "iterations": 59,
+        "accepted": true,
+        "observed": 0.0006704288003894854
+      },
+      {
+        "index": 31,
+        "status": 0,
+        "iterations": 50,
+        "accepted": true,
+        "observed": 7.459186691197343e-05
+      }
+    ]
+  },
+  "status": "PASS"
+}

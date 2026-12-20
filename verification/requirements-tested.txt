@@ -1,0 +1,7 @@
+# Direct dependencies used to produce the distributed data with CPython 3.13.3.
+# The last package is needed only for figures.py.
+numpy==2.5.2
+sympy==1.14.0
+opt_einsum==3.4.0
+scipy==1.18.1
+matplotlib==3.11.2

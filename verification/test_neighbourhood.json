@@ -1,0 +1,9 @@
+{
+  "seed": 730088,
+  "samples": 624,
+  "axes_per_sample": 257,
+  "max_reference_error": 1.5265566588595902e-16,
+  "min_sample_max_UVW_per_y2": 0.0005904362285754396,
+  "max_constraint_residual": 9.058598849939972e-18,
+  "status": "PASS"
+}
